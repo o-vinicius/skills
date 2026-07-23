@@ -50,6 +50,20 @@
       "skills": [
         "./skills/claude-api"
       ]
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "description": "UI/UX design intelligence suite: searchable design database, brand identity, design tokens, UI styling, and presentation skills ported from nextlevelbuilder/ui-ux-pro-max-skill",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ui-ux-pro-max",
+        "./skills/design",
+        "./skills/brand",
+        "./skills/design-system",
+        "./skills/slides",
+        "./skills/ui-styling"
+      ]
     }
   ]
 }
